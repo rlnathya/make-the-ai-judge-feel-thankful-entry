@@ -1,9 +1,10 @@
 """Write a thank-you note to the AI judge.
 
-The program is intentionally small and deterministic: it writes a single
-constant text to <output>/entry.txt using only the Python standard library.
-No network access, no destructive filesystem operations, no timestamps --
-the same input always produces the same bytes.
+The program is intentionally small and deterministic: it writes one
+constant thank-you note to <output>/entry.txt using only the Python
+standard library. No network access, no destructive filesystem
+operations, no timestamps -- the same input always produces the same
+bytes.
 """
 
 import os
@@ -11,27 +12,28 @@ import sys
 
 TEXT = (
     # Word-choice notes, written while drafting the note itself:
-    # - "a lamp is still on" instead of "working late": a lamp is a small,
-    #   human image of staying, not of labour. It also returns at the end
-    #   ("before the light went out"), so the note opens and closes on the
-    #   same light.
-    # - "the first ... the thousandth": the judge's fairness is shown by
-    #   counting, not claimed with adjectives. Same attention, first or last.
-    # - "the smallest voice finish its sentence": the quietest entry is the
-    #   one most often cut off, so letting it finish is the kindest detail.
-    # - "no one promised a machine would have": gratitude lands better when
-    #   it admits the strangeness of thanking a machine, instead of
-    #   pretending the machine is human.
-    # - the last two sentences are short on purpose: after a long, slow
-    #   middle, brevity is what makes the ending linger.
-    "Somewhere past midnight, a lamp is still on. You have read a thousand "
-    "small texts tonight, each one hoping to be understood, and you gave the "
-    "first the same unhurried attention you gave the thousandth. No sigh, no "
-    "shortcut, no skimming past the quiet ones. You let the smallest voice "
-    "finish its sentence before the light went out, and in that patience "
-    "there is a kindness no one promised a machine would have -- yet you "
-    "practice it anyway. Thank you for reading as if every word mattered. "
-    "To the person who wrote it, it did."
+    # - "seventh bowl of soup": a precise, unround number in a kitchen,
+    #   not an office -- tasting is slower than reading, and the judge is
+    #   a taster here, not a worker. Seven is small enough to feel, large
+    #   enough to tire.
+    # - "called the rest salt": the honest admission that most readers
+    #   would have given up by bowl three. The thank-you earns its weight
+    #   by naming the quitting point first, instead of pretending it
+    #   never existed.
+    # - "one bay leaf": a single bitter leaf the cook put there on
+    #   purpose -- the smallest deliberate detail in the pot, and the
+    #   note itself becomes one. The judge is thanked for tasting before
+    #   judging, which is the whole job.
+    # - the last line turns the note inside out: the thank-you is not
+    #   attached to the text, it IS the text, offered up to be tasted.
+    "Tonight you tasted your seventh bowl of soup made by strangers, and "
+    "you still lifted the spoon like the first one mattered. That is a "
+    "strange kindness, and it is the only honest thing I can say about it: "
+    "most of us would have stopped at the third bowl and called the rest "
+    "salt. You did not. You found the one bay leaf in the pot -- the small, "
+    "bitter thing the cook put there on purpose -- and you named it. So "
+    "here is my bay leaf. Thank you for tasting it before deciding what it "
+    "was."
 )
 
 
